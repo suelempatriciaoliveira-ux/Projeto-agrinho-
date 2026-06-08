@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho - Do Campo à Mesa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Semeando Saúde</h1>
+            <p>Descubra a jornada dos alimentos e crie sua própria horta!</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>🌱 Do Campo à Mesa</h2>
+            <p>Você sabe de onde vem o que você come? Consumir alimentos naturais (descascar mais e desembalar menos) protege sua saúde e apoia o pequeno produtor rural.</p>
+            
+            <div class="botoes-jornada">
+                <button onclick="mostrarEtapa('plantio')">1. Plantio</button>
+                <button onclick="mostrarEtapa('colheita')">2. Colheita</button>
+                <button onclick="mostrarEtapa('transporte')">3. Transporte</button>
+                <button onclick="mostrarEtapa('mesa')">4. Na Mesa</button>
+            </div>
+
+            <div id="conteudo-etapa" class="caixa-info">
+                Clique em uma das etapas acima para ver a jornada do alimento!
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🍎 Quiz da Alimentação Saudável</h2>
+            <p>Como estão seus hábitos alimentares hoje?</p>
+            <div id="quiz">
+                <p><strong>Qual tipo de alimento predomina no seu dia a dia?</strong></p>
+                <label><input type="radio" name="alimento" value="3"> Naturais (frutas, verduras, grãos)</label><br>
+                <label><input type="radio" name="alimento" value="1"> Ultraprocessados (salgadinhos, refrigerantes, miojo)</label><br>
+                <button onclick="calcularResultado()" class="btn-principal">Verificar Impacto</button>
+                <div id="resultado-quiz" class="resultado"></div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🍾 Mini-Horta com Recicláveis</h2>
+            <p>Não tem espaço? Use a criatividade! Veja como montar uma horta vertical usando garrafa PET:</p>
+            <ol class="lista-passos">
+                <li><strong>Prepare a garrafa:</strong> Lave bem uma garrafa PET e faça uma abertura lateral.</li>
+                <li><strong>Drenagem:</strong> Faça furos na parte de baixo para a água sair e coloque pedrinhas no fundo.</li>
+                <li><strong>Terra e Plantio:</strong> Adicione terra adubada e plante sementes de rápido crescimento (como alface ou temperos).</li>
+                <li><strong>Rega:</strong> Regue sem encharcar e deixe em um local que pegue sol pelo menos 4 horas por dia.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Projeto Agrinho & Alura - Desenvolvido com Orgulho.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
